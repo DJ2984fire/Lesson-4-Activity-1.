@@ -1,0 +1,4 @@
+# Lopp from 1 to 10
+for i in range(1, 11):
+    # Print the multiplication of 23 by i
+    print("23 *" ,i, "=",23 * i)
